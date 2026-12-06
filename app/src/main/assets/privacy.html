@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air Media Privacy Policy</title>
+<style>
+  :root { --bg:#ffffff; --text:#1d1f23; --muted:#5b6068; --card:#f2f4f7; --accent:#1f7a4d; --line:#e1e4e8; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#0F1115; --text:#E8EAED; --muted:#9AA0A6; --card:#1A1D23; --accent:#2EB872; --line:#262A31; }
+  }
+  :root[data-theme="dark"] { --bg:#0F1115; --text:#E8EAED; --muted:#9AA0A6; --card:#1A1D23; --accent:#2EB872; --line:#262A31; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:28px 0 6px; }
+  p, li { color:var(--text); }
+  .muted { color:var(--muted); font-size:14px; }
+  .summary { background:var(--card); border-left:4px solid var(--accent); padding:14px 16px; border-radius:0 12px 12px 0; margin:20px 0; }
+  .summary p { margin:4px 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Air Media Privacy Policy</h1>
+  <p class="muted">Effective date: 23 November 2026 · Applies to the Air Media app for Android (package <code>com.airgesture.media</code>)</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> Air Media does not collect, store, sell or share any personal data.</p>
+    <p>The camera is used only to see your hand. Each camera frame is processed on your phone, in real time, and discarded immediately. No image or video is ever saved or sent anywhere.</p>
+    <p>The app has no internet permission, so it cannot send anything off your phone.</p>
+  </div>
+
+  <h2>What the app does</h2>
+  <p>Air Media lets you control music and video playback with hand gestures in front of your phone's front camera: swipe right or left for the next or previous track, swipe up or down to change the volume, and hold an open palm still to play or pause.</p>
+
+  <h2>Camera</h2>
+  <ul>
+    <li>Air Media uses the front camera only while you have switched it on. While it is on, Android shows a permanent notification and the system camera indicator.</li>
+    <li>Each frame is analysed on your device by a hand-tracking model (Google MediaPipe Hand Landmarker, included inside the app). The model finds the position of your hand; the app keeps only the latest hand position, for about two seconds, to recognise a gesture.</li>
+    <li>Frames are never recorded, stored, uploaded, or shown to anyone. Faces and surroundings are not analysed or kept.</li>
+    <li>You can stop it at any time with the power button, the notification's Stop button, or the Quick Settings tile, and you can revoke camera permission in Android settings.</li>
+  </ul>
+
+  <h2>Permissions and phone features</h2>
+  <table>
+    <tr><th>Permission / feature</th><th>Why it is used</th></tr>
+    <tr><td>Camera</td><td>To see your hand gestures, processed on the device only.</td></tr>
+    <tr><td>Foreground service (camera)</td><td>To keep recognising gestures while you use other apps, with a visible notification.</td></tr>
+    <tr><td>Notifications</td><td>To show the "Air gestures on" notification with a Stop button.</td></tr>
+    <tr><td>Vibration</td><td>Optional short vibration when a gesture is recognised.</td></tr>
+    <tr><td>Proximity sensor</td><td>To pause the camera while the phone is in a pocket or face down (can be switched off in Settings). The reading is used instantly and not stored.</td></tr>
+    <tr><td>Media buttons and volume</td><td>To send next, previous and play/pause commands and change the media volume. The app cannot see what you are playing.</td></tr>
+    <tr><td>Network state</td><td>Requested by a background-task component inside Google's MediaPipe library so that Android can schedule its tasks. Air Media has no internet permission, so it cannot connect to the internet. The library's usage-reporting upload is removed from the app.</td></tr>
+  </table>
+
+  <h2>Data stored on your phone</h2>
+  <p>The app stores only your settings (sensitivity, swap left/right, vibration, pause when the screen is off, pause in pocket, light or dark appearance) in the app's private storage on your phone. They are not backed up to the cloud and are deleted when you uninstall the app.</p>
+
+  <h2>Data collection and sharing</h2>
+  <ul>
+    <li>No personal data is collected.</li>
+    <li>No data is shared with or sold to anyone.</li>
+    <li>No accounts, sign-in, advertising, analytics or tracking.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Air Media does not collect personal information from anyone, including children under 13.</p>
+
+  <h2>Security</h2>
+  <p>Because camera frames never leave your phone and are not stored, there is no gesture or camera data that could be exposed in a data breach.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published at this address with a new effective date, and in the app.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <strong>Ayan</strong>, syedayanalidev@gmail.com</p>
+</main>
+</body>
+</html>
