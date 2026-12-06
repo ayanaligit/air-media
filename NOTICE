@@ -1,0 +1,13 @@
+Air Media
+Copyright (c) 2026 Ayan
+
+This product includes third-party components:
+
+MediaPipe (com.google.mediapipe:tasks-vision) and the Hand Landmarker model
+(app/src/main/assets/hand_landmarker.task)
+Copyright Google LLC. Licensed under the Apache License, Version 2.0.
+https://github.com/google-ai-edge/mediapipe
+
+AndroidX (CameraX, Core, Lifecycle)
+Copyright The Android Open Source Project. Licensed under the Apache License, Version 2.0.
+https://www.apache.org/licenses/LICENSE-2.0
